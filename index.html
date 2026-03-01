@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="screen-orientation" content="landscape">
+  <!-- HTML Meta Tags -->
+  <title>Cosmic Coder — Prove Your Skill. On-Chain</title>
+  <meta name="description" content="A next-generation blockchain game powered by zero-knowledge proofs and on-chain contracts. Built on Stellar Testnet to deliver trustless gameplay and cryptographic fairness.">
+  <!-- Facebook Meta Tags -->
+  <meta property="og:url" content="https://klorenn.github.io/Cosmic-Coder-/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cosmic Coder — Prove Your Skill. On-Chain">
+  <meta property="og:description" content="A next-generation blockchain game powered by zero-knowledge proofs and on-chain contracts. Built on Stellar Testnet to deliver trustless gameplay and cryptographic fairness.">
+  <meta property="og:image" content="https://klorenn.github.io/Cosmic-Coder-/og-image.png">
+  <!-- Twitter Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="twitter:domain" content="klorenn.github.io">
+  <meta property="twitter:url" content="https://klorenn.github.io/Cosmic-Coder-/">
+  <meta name="twitter:title" content="Cosmic Coder — Prove Your Skill. On-Chain">
+  <meta name="twitter:description" content="A next-generation blockchain game powered by zero-knowledge proofs and on-chain contracts. Built on Stellar Testnet to deliver trustless gameplay and cryptographic fairness.">
+  <meta name="twitter:image" content="https://klorenn.github.io/Cosmic-Coder-/og-image.png">
+  <!-- Meta Tags Generated via https://www.opengraph.xyz -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
+  <link rel="manifest" href="./site.webmanifest">
+  <meta name="msapplication-TileColor" content="#0a0a0f">
+  <meta name="theme-color" content="#0a0a0f">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      min-height: 100vh;
+      background: #0a0a0f;
+      overflow: hidden;
+    }
+    /* Contenedor a tamaño viewport; Phaser Scale.FIT + CENTER_BOTH se encargan del canvas */
+    #game-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: #0a0a0f;
+      overflow: hidden;
+    }
+    #game-container {
+      z-index: 0;
+    }
+    #game-container canvas {
+      display: block;
+      max-width: 100%;
+      max-height: 100%;
+      image-rendering: auto;
+      image-rendering: -webkit-optimize-contrast;
+    }
+    .rotate-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: #0a0a0f;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      box-sizing: border-box;
+    }
+    .rotate-overlay.show {
+      display: flex;
+    }
+    .rotate-overlay-inner {
+      text-align: center;
+      color: #fff;
+      max-width: 320px;
+    }
+    .rotate-title {
+      font-size: 1.5rem;
+      margin-bottom: 0.75rem;
+      color: #00ffff;
+    }
+    .rotate-sub, .rotate-sub-en {
+      font-size: 1rem;
+      opacity: 0.9;
+      margin: 0.25rem 0;
+    }
+  </style>
+</head>
+<body>
+  <div id="rotate-overlay" class="rotate-overlay" aria-hidden="true">
+    <div class="rotate-overlay-inner">
+      <p class="rotate-title">📱 Play in landscape</p>
+      <p class="rotate-sub">Gira el dispositivo a horizontal para jugar.</p>
+      <p class="rotate-sub-en">Please rotate your device to landscape.</p>
+    </div>
+  </div>
+  <div id="game-container"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
